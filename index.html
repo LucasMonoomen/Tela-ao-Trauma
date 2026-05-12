@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberJovem - Cyberbullying</title>
+    <meta name="description" content="Portal oficial de denúncias de cyberbullying. Lei 14.811/2024. Protocolo completo, apoio psicológico 24h, preservação de provas e rede oficial de proteção.">
+    
+    <!-- Open Graph & SEO -->
+    <meta property="og:title" content="🛡️ Denuncie Cyberbullying | Portal Oficial Brasil">
+    <meta property="og:description" content="Denuncie cyberbullying com segurança. Lei 14.811/2024 garante 2-4 anos de prisão. Apoio psicológico imediato.">
+    <meta property="og:image" content="https://denunciecyberbullying.com.br/og-image.jpg">
+    <meta property="og:url" content="https://denunciecyberbullying.com.br">
+    <meta name="twitter:card" content="summary_large_image">
+    
+    <!-- PWA -->
+    <link rel="manifest" href="data:application/manifest+json,{
+        'name': 'Denuncie Cyberbullying',
+        'short_name': 'Cyberbullying',
+        'description': 'Portal oficial de denúncias',
+        'start_url': '/',
+        'display': 'standalone',
+        'background_color': '#581c87',
+        'theme_color': '#c03d92',
+        'icons': [{'src': 'data:image/svg+xml;base64,...', 'sizes': '192x192', 'type': 'image/png'}]
+    }">
+    <meta name="theme-color" content="#c03d92">
+    
+    <!-- Preload Critical Resources -->
+    <link rel="preload" href="data:font/woff2;base64,..." as="font" type="font/woff2" crossorigin>
+    <link rel="icon" type="image/png" href="img/logo.png">
+    <link rel="stylesheet" href="style.css">
+    
+
+</head>
+<body>
+    <!-- Progress Bar -->
+    <div class="progress-container">
+        <div class="progress-bar" id="progressBar"></div>
+    </div>
+
+    <header id="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="#hero" class="logo">
+                    Denuncie Cyberbullying
+                </a>
+                <button class="nav-toggle" aria-label="Abrir menu" id="navToggle">
+                    ☰
+                </button>
+                <nav id="nav">
+                    <ul>
+                        <li><a href="#o-que-e" data-section="o-que-e">O que é?</a></li>
+                        <li><a href="#protocolo" data-section="protocolo">Protocolo</a></li>
+                        <li><a href="#como-denunciar" data-section="como-denunciar">Denunciar</a></li>
+                        <li><a href="#ajuda" data-section="ajuda">Ajuda</a></li>
+                        <li><a href="tel:188" class="btn btn-emergency" style="padding: 0.75rem 1.5rem; font-size: 0.9rem;">188</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Hero -->
+        <section id="hero" class="hero">
+            <h1>Você Não Está Sozinho</h1>
+            <p class="hero-lead">
+                Cyberbullying é <strong>CRIME</strong> pela Lei 14.811/2024. 
+                Pena de 2 a 4 anos de prisão + multa. 
+                Saiba seus direitos, preserve provas e receba apoio psicológico imediato.
+            </p>
+            
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number">93%</span>
+                    <span class="stat-label">Não denunciam</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">1 em 3</span>
+                    <span class="stat-label">Jovens afetados</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">52%↑</span>
+                    <span class="stat-label">Pós-pandemia</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">2-4 anos</span>
+                    <span class="stat-label">Pena de prisão</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- O que é Cyberbullying -->
+        <section id="o-que-e" class="section">
+            <div class="section-header">
+                <h2 class="section-title">O que é Cyberbullying?</h2>
+                <p class="section-subtitle">
+                    Crime tipificado no Artigo 147-A do Código Penal. Lei 14.811/2024.
+                </p>
+            </div>
+            <div class="info-grid">
+                <div class="info-card">
+                    <div class="card-icon primary">📱</div>
+                    <h3 class="card-title">Características Legais</h3>
+                    <ul style="margin-top: 1.5rem; padding-left: 1.5rem;">
+                        <li>✅ Repetição intencional e sistemática</li>
+                        <li>⚖️ Desequilíbrio de poder real</li>
+                        <li>🎯 Intenção comprovada de causar dano</li>
+                        <li>💻 Qualquer meio digital (redes, WhatsApp, SMS)</li>
+                        <li>📍 Exposição a risco ou constrangimento</li>
+                    </ul>
+                </div>
+                <div class="info-card">
+                    <div class="card-icon accent">⚖️</div>
+                    <h3 class="card-title">Texto da LEI 14.811/2024</h3>
+                    <div style="margin-top: 1.5rem; background: rgba(0,0,0,0.3); padding: 1.5rem; border-radius: 12px; font-family: var(--font-mono); font-size: 0.95rem;">
+                        <strong>Art. 147-A. Perseguir:</strong><br>
+                        <span style="color: var(--success-500);">"Perseguir alguém, por qualquer meio, inclusive digital, de maneira reiterada, expondo-o a risco ou constrangimento."</span><br><br>
+                        <strong>Pena:</strong> reclusão, de 2 (dois) a 4 (quatro) anos, e multa.
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Protocolo de Ação -->
+        <section id="protocolo" class="section">
+            <div class="section-header">
+                <h2 class="section-title">Protocolo Oficial (5 Minutos)</h2>
+                <p class="section-subtitle">Siga exatamente esta ordem. Cada passo é essencial para a comprovação legal.</p>
+            </div>
+            
+            <div class="checklist">
+                <div class="checklist-header">
+                    <h3 class="checklist-title">Checklist de Proteção Imediata</h3>
+                    <p class="checklist-subtitle">Marque conforme completar cada etapa</p>
+                </div>
+                <div class="checklist-items">
+                    <div class="checklist-item" data-step="1" tabindex="0" role="checkbox" aria-checked="false">
+                        <div class="checklist-icon">1</div>
+                        <div>
+                            <strong>🔇 PAREM DE RESPONDER</strong><br>
+                            <small>NUNCA responda ao agressor. Qualquer reação o alimenta. Silêncio é sua primeira vitória legal.</small>
+                        </div>
+                    </div>
+                    <div class="checklist-item" data-step="2" tabindex="0" role="checkbox" aria-checked="false">
+                        <div class="checklist-icon">2</div>
+                        <div>
+                            <strong>📸 REGISTRE TUDO</strong><br>
+                            <small>Screenshot COMPLETO com data/hora/URL. Salve em pasta "PROVAS_CYBERBULLYING". PDF também.</small>
+                        </div>
+                    </div>
+                    <div class="checklist-item" data-step="3" tabindex="0" role="checkbox" aria-checked="false">
+                        <div class="checklist-icon">3</div>
+                        <div>
+                            <strong>🚫 BLOQUEIE IMEDIATAMENTE</strong><br>
+                            <small>Perfil → Bloquear → Relatar → Denunciar. TODAS as contas do agressor.</small>
+                        </div>
+                    </div>
+                    <div class="checklist-item" data-step="4" tabindex="0" role="checkbox" aria-checked="false">
+                        <div class="checklist-icon">4</div>
+                        <div>
+                            <strong>📞 DISQUE 188 AGORA</strong><br>
+                            <small>Direitos Humanos registra denúncia oficial com número de protocolo.</small>
+                        </div>
+                    </div>
+                    <div class="checklist-item" data-step="5" tabindex="0" role="checkbox" aria-checked="false">
+                        <div class="checklist-icon">5</div>
+                        <div>
+                            <strong>📤 ENVIE PROVAS</strong><br>
+                            <small>SaferNet + Boletim de Ocorrência + Anexo das provas coletadas.</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Como Denunciar -->
+        <section id="como-denunciar" class="section">
+            <div class="section-header">
+                <h2 class="section-title">Canais Oficiais de Denúncia</h2>
+                <p class="section-subtitle">Todos gratuitos, anônimos e 24h. Escolha o mais adequado ao seu caso.</p>
+            </div>
+            <div class="action-buttons">
+                <a href="https://www12.senado.leg.br/noticias/audios/2021/07/disque-188-oferece-apoio-emocional-e-prevencao-ao-suicidio" class="btn btn-emergency" aria-label="Emergência Direitos Humanos">
+                     188 Direitos Humanos
+                </a>
+                <a href="https://www.gov.br/pt-br/servicos/denunciar-violacao-de-direitos-humanos" class="btn btn-emergency" aria-label="Disque 100 Criança">
+                    👮 Disque 100
+                </a>
+                <a href="https://new.safernet.org.br/" target="_blank" rel="noopener" class="btn btn-primary">
+                    🖥️ SaferNet Brasil
+                </a>
+                <a href="https://www.gov.br/pf/pt-br" target="_blank" rel="noopener" class="btn btn-primary">
+                    🏛️ Polícia Federal
+                </a>
+                <a href="https://cvv.org.br/" target="_blank" rel="noopener" class="btn btn-secondary">
+                    💙 CVV 24h (188)
+                </a>
+                <a href="https://www.mpsp.mp.br/" target="_blank" rel="noopener" class="btn btn-secondary">
+                    ⚖️ Ministério Público
+                </a>
+            </div>
+
+        </section>
+
+        <!-- Ajuda -->
+        <section id="ajuda" class="section">
+            <div class="section-header">
+                <h2 class="section-title">Rede Completa de Apoio</h2>
+                <p class="section-subtitle">Psicológico, jurídico e social. Você tem direito a todo este suporte.</p>
+            </div>
+            <div class="info-grid">
+                <div class="info-card">
+                    <div class="card-icon primary">🏫</div>
+                    <h3 class="card-title">Escola/Universidade</h3>
+                    <p style="margin-top: 1.5rem; font-size: 1.1rem;">
+                        Coordenação Pedagógica → Conselho Tutelar → 
+                        <strong>Notificação obrigatória em 24h</strong> (ECA Art. 13)
+                    </p>
+                </div>
+                <div class="info-card">
+                    <div class="card-icon accent">👨‍⚕️</div>
+                    <h3 class="card-title">Apoio Psicológico</h3>
+                    <p style="margin-top: 1.5rem; font-size: 1.1rem;">
+                        CVV 188 | CAPS 24h | Psicologia Escolar | 
+                        SUS Emergência Psiquiátrica
+                    </p>
+                </div>
+                <div class="info-card">
+                    <div class="card-icon danger">⚖️</div>
+                    <h3 class="card-title">Assistência Jurídica</h3>
+                    <p style="margin-top: 1.5rem; font-size: 1.1rem;">
+                        <strong>GRATUITA:</strong> Defensoria Pública | MPF | OAB | 
+                        Juizado Especial Criminal
+                    </p>
+                </div>
+                <div class="info-card">
+                    <div class="card-icon danger">⚖️</div>
+                    <h3 class="card-title">Assistência Jurídica</h3>
+                    <p style="margin-top: 1.5rem; font-size: 1.1rem;">
+                        <strong>GRATUITA:</strong> Defensoria Pública | MPF | OAB | 
+                        Juizado Especial Criminal
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Emergency Bar -->
+        <div class="emergency-bar">
+            <div class="emergency-phone"> EMERGÊNCIA: 188</div>
+            <div style="font-size: 1.2rem; opacity: 0.95; z-index: 1;">
+                Direitos Humanos - 24h - Gratuito - Anônimo
+            </div>
+            <a href="tel:188" class="btn btn-emergency">Ligar Agora</a>
+        </div>
+    </main>
+
+    <footer>
+            <div class="footer-bottom">
+                <p>Portal oficial de denúncias | Lei 14.811/2024 | Todos os direitos reservados © 2024</p>
+                <p style="margin-top: 0.5rem; font-size: 0.8rem; opacity: 0.6;">
+                    Desenvolvido com ❤️ para proteger vidas | Não substitui atendimento profissional
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal Termos Legais -->
+    <div class="modal" id="legalModal" role="dialog" aria-labelledby="modalTitle" aria-hidden="true">
+        <div class="modal-content">
+            <button class="modal-close" aria-label="Fechar modal">×</button>
+            <h2 id="modalTitle" style="margin-bottom: 1.5rem; color: #fff;">Termos Legais e Responsabilidade</h2>
+            <div style="font-size: 0.95rem; line-height: 1.8;">
+                <p><strong>1. Base Legal:</strong> Informações baseadas na Lei 14.811/2024 e normativas vigentes.</p>
+                <p><strong>2. Não substitui:</strong> Este portal complementa, mas não substitui, atendimento profissional de psicólogos, advogados ou autoridades.</p>
+                <p><strong>3. Denúncias:</strong> Todas as orientações seguem protocolos oficiais do governo brasileiro.</p>
+                <p><strong>4. Privacidade:</strong> Este é um portal informativo. Não coletamos dados pessoais.</p>
+                <p style="margin-top: 2rem; font-size: 0.9rem; opacity: 0.8;">
+                    Em caso de emergência, ligue imediatamente 188.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
